@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<clientes>
+  <cliente>
+    <Id>200</Id>
+    <Nome>Carlos Segurança</Nome>
+    <Email>carlos@teste.com</Email>
+    <CPF>4b139bae72b0d06e6d93ceb06f03</CPF>
+  </cliente>
+</clientes>
